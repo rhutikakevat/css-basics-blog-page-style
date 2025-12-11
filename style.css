@@ -1,0 +1,82 @@
+:root {
+    --primary-color: #5b5a5a;
+    --secondary-color: #6f6e6e;
+}
+
+.container {
+    padding: 1rem;
+}
+
+.navigation {
+    text-align: center;
+    color: white;
+}
+
+.nav-brand {
+    background-color: var(--primary-color);
+    padding: 20px;
+    font-weight: 500;
+}
+
+.list {
+    background-color: var(--secondary-color);
+    padding: 17px;
+}
+
+.list-non-bullet {
+    list-style-type: none;
+}
+
+.list-item-inline {
+    display: inline;
+    padding: 0rem 1.5rem;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.navigation .link {
+    color: rgb(234, 233, 233);
+    font-size: smaller;
+}
+
+.heading {
+    text-align: center;
+    border: 1px solid rgb(223, 220, 220);
+    padding: 16px;
+    font-weight: 500;
+}
+
+.content {
+    padding: 15px;
+    border: 1px solid rgb(223, 220, 220);
+
+}
+
+.list-Footer {
+    text-align: center;
+    background-color: #5b5a5a;
+    padding: 16px
+}
+
+.list-Footer .link {
+    color: rgb(234, 233, 233);
+    font-size: small;
+}
+
+.list-Post {
+    border: 1px solid rgb(223, 220, 220);
+    padding: 27px 20px;
+}
+
+.list-item-style {
+    padding: 10px 0px;
+    border-bottom: 1px solid rgb(223, 220, 220);
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+/* .link-active {} */
